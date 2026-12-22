@@ -239,3 +239,4 @@ fun StudentLogoutScreen(s:AppData,go:(Int)->Unit,logout:()->Unit) {
     AppButton("Đăng xuất",logout,Modifier.fillMaxWidth(),Palette.Red)
     SoftButton("Hủy và quay lại Cài đặt",{go(29)},Modifier.fillMaxWidth())
 }
+// Cập nhật cấu hình cá nhân và cài đặt

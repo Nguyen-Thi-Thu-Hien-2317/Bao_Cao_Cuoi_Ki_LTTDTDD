@@ -144,3 +144,5 @@ fun AdminSettingsScreen(s:AppData,go:(Int)->Unit,logout:()->Unit) {
         confirmButton={TextButton(onClick={confirmLogout=false;logout()}){AppText("Đăng xuất",color=Palette.Red)}},
         dismissButton={TextButton(onClick={confirmLogout=false}){AppText("Hủy")}})
 }
+
+// C?p nh?t giao di?n Admin
